@@ -11,6 +11,12 @@ I have used following technologies in this project
 
 _**Project Outcomes**_ : [Project outcome Diagram](http://www.imagebam.com/image/e1d636714483393)
 
+**Project Description:**\
+I have created two projects, one belongs to **ClientProject** (developed in Console programming App). The main purpose of this project to make a Maze house (MAZE Game) for PONY and save him from the DomoKun (monster). The project also consumes the resources of WebAPI and Describe the complete information and location of player (pony) in the Maze house.\
+Second, a project I have developed has related to **WEBServer** (WebAPI Services project).This project is based on Web API resources available for external devices and Clients for consumption of resources on runtime.  
+
+
+
  
 
 
